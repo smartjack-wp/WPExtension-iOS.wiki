@@ -16,3 +16,10 @@ SmartJack 내에서 iOS 프로젝트에 흩어져 있는 Extension을 통합하�
 [Float+Extension Guide]()
 
 
+### ExtensionList
+
+- [ ] Int
+- [ ] Float
+
+
+
