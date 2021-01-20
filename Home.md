@@ -1,1 +1,3 @@
-Welcome to the WPExtension-iOS wiki!
+iOS 프로젝트에 흩어져 있는 Extension을 통합하기 위한 private library
+
+- author : onemoon
