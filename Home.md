@@ -1,3 +1,4 @@
-iOS 프로젝트에 흩어져 있는 Extension을 통합하기 위한 private library
+Work and Play iOS Extension
 
-- author : onemoon
+iOS 프로젝트에 흩어져 있는 Extension을 통합하고 관리하기 위한 private library
+
