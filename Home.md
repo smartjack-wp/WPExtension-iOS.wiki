@@ -23,21 +23,10 @@ pod 'WPExtension', :git => 'https://github.com/smartjack-wp/WPExtension-iOS'
 4. cocoa pods 업데이트
     - [Private Cocoapods Library update guide]() 참고
 
-### Guide
+### Summaries
 
-guide 에는 간단한 summary 만 작성하고, 자세한 내용은 코드상의 Quick Help 혹은 구현된 파일의 주석을 참고하도록 하자.
+Summaries 에는 간단한 설명만 작성하고, 자세한 내용은 코드상의 Quick Help 혹은 구현된 파일의 주석을 참고하도록 하자.
 
-|Short|Long|
-|---|---|
-|SV|Static Variable|
-|CP|Computed Property|
-|IM|Instance Method|
-|SM|Static Method|
-
-
-[Int+Extension Summaries](https://github.com/smartjack-wp/WPExtension-iOS/wiki/Int---Extension-Summaries)
-
-[Float+Extension Summaries](https://github.com/smartjack-wp/WPExtension-iOS/wiki/Float-Extension-Summaries)
-
+[Extension Summaries](https://github.com/smartjack-wp/WPExtension-iOS/wiki/Extension-Summaries)
 
 
