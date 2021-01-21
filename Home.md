@@ -17,6 +17,13 @@ pod 'WPExtension', :git => 'https://github.com/smartjack-wp/WPExtension-iOS'
 업데이트 방식
 
 ### Guide
+|Short|Long|
+|---|---|
+|SV|Static Variable|
+|CP|Computed Property|
+|IM|Instance Method|
+|SM|Static Method|
+
 
 [Int+Extension Guide]()
 
