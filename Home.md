@@ -15,8 +15,8 @@ pod 'WPExtension', :git => 'https://github.com/smartjack-wp/WPExtension-iOS'
 ### 업데이트
 
 1. 필요한 Extension 기능 추가
-2. 해당 기능 Test 
-    - 이때 테스트 코드를 작성해야 하며, 최대한 Code Coverage 를 높히도록 하자.
+2. TestPlan을 통해서 추가된 혹은 기존의 기능들을 테스트하고 확인한다.
+    - 반드시 테스트 코드를 작성해야 하며, 최대한 Code Coverage 를 높히도록 하자.
     - 여기서 **최대한** 이라는 말은 불가피한 경우( 어쩔수 없는 guard else 구문 등등 )를 제외하고 모두 테스트가 되어야 함을 의미
 3. Quick Help 작성
     - [Quick Help Writing Guide](https://github.com/smartjack-wp/WPExtension-iOS/wiki/Quick-Help-Writing-Guide) 참고
