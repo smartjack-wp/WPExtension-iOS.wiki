@@ -20,7 +20,7 @@ pod 'WPExtension', :git => 'https://github.com/smartjack-wp/WPExtension-iOS'
 3. Quick Help 작성
     - [Quick Help Writing Guide]() 참고
 4. cocoa pods 업데이트
-    - [private library update guide]() 참고
+    - [Private Cocoapods Library update guide]() 참고
 
 ### Guide
 
