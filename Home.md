@@ -35,9 +35,9 @@ guide 에는 간단한 summary 만 작성하고, 자세한 내용은 코드상�
 |SM|Static Method|
 
 
-[Int+Extension Guide]()
+[Int+Extension Summaries](https://github.com/smartjack-wp/WPExtension-iOS/wiki/Int---Extension-Summaries)
 
-[Float+Extension Guide]()
+[Float+Extension Summaries](https://github.com/smartjack-wp/WPExtension-iOS/wiki/Float-Extension-Summaries)
 
 
 
