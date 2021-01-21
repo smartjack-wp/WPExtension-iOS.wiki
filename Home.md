@@ -18,9 +18,9 @@ pod 'WPExtension', :git => 'https://github.com/smartjack-wp/WPExtension-iOS'
 2. 해당 기능 Test 
     - 이때 테스트 코드를 작성해야 하며, 최대한 Code Coverage 를 높히도록 하자.
 3. Quick Help 작성
-    - Quick Help 작성 가이드 참고
+    - [Quick Help Writing Guide]() 참고
 4. cocoa pods 업데이트
-    - private library 업데이트 가이드 참고
+    - [private library update guide]() 참고
 
 ### Guide
 
