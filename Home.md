@@ -14,9 +14,18 @@ pod 'WPExtension', :git => 'https://github.com/smartjack-wp/WPExtension-iOS'
 
 ### 업데이트
 
-업데이트 방식
+1. 필요한 Extension 기능 추가
+2. 해당 기능 Test 
+    - 이때 테스트 코드를 작성해야 하며, 최대한 Code Coverage 를 높히도록 하자.
+3. Quick Help 작성
+    - Quick Help 작성 가이드 참고
+4. cocoa pods 업데이트
+    - private library 업데이트 가이드 참고
 
 ### Guide
+
+guide 에는 간단한 summary 만 작성해 놓았고, 자세한 사항은 코드상의 Quick Help 혹은 구현된 파일을 가보면 상세 설명이 있다.
+
 |Short|Long|
 |---|---|
 |SV|Static Variable|
