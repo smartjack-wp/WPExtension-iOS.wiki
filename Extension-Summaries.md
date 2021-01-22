@@ -75,3 +75,8 @@
 
 ( v1.0.0 ) 이미지를 base64 encoding된 텍스트를 포함한 소스 텍스트로 변환한다.
 
+# Array + Extension
+
+### [ CP ] isNotEmpty: Bool
+
+( v1.0.0 ) Array 의 element가 존재하는지 확인하기 위한 함수
