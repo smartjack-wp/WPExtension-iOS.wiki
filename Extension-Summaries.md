@@ -1,5 +1,7 @@
 |Short|Long|
 |---|---|
+|E|Enum|
+|CI|Convenience Initializer|
 |SV|Static Variable|
 |CP|Computed Property|
 |IM|Instance Method|
@@ -80,3 +82,39 @@
 ### [ CP ] isNotEmpty: Bool
 
 ( v1.0.0 ) Array 의 element가 존재하는지 확인하기 위한 함수
+
+# Date + Extension
+
+### [ E ] WPDateFormat
+
+( v1.0.0 ) 자주 사용되는 dateFormat을 정리
+
+|case|dateformat|
+|---|---|
+|dotDate|yyyy.MM.dd|
+|dotDateUntilMinute|yyyy.MM.dd HH:mm|
+|dotDateUntilSecond|yyyy.MM.dd HH:mm:ss|
+|dashDate|yyyy-MM-dd|
+|dashDateUntilMinute|yyyy-MM-dd HH:mm|
+|dashDateUntilSecond|yyyy-MM-dd HH:mm:ss|
+|serverDate|yyyy-MM-dd'T'HH:mm:ss.SSZ|
+
+### [ CI ] init?(_:String?, dateFormat: WPDateFormat)
+
+( v1.0.0 ) Date 를 나타내는 스트링이 사용된 패턴으로 인식되면 Date 형식으로 생성된다.
+
+### [ CI ] init?(_:String?, dateFormat: String)
+
+( v1.0.0 ) Date 를 나타내는 스트링이 사용된 DateFormat으로 인식되면 Date 형식으로 생성된다.
+
+### [ CI ] init?(year: Int, month: Int, day: Int, hour: Int = 0, minute: Int = 0, second: Int = 0)
+
+( v1.0.0 ) 연 월 일 등등 dateComponent의 조합으로 원하는 날짜를 만드는 initializer
+
+### [ IM ] formattedString(_: WPDateFormat)
+
+( v1.0.0 ) Date 를 원하는 형식의 스트링으로 표현하기 위한 메서드
+
+### [ IM ] formattedString(_: String)
+
+( v1.0.0 ) Date 를 원하는 형식의 스트링으로 표현하기 위한 메서드
