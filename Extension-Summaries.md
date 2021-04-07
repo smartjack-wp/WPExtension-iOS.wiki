@@ -221,6 +221,14 @@ v1.0.0
 
 date의 일을 나타낸다.
 
+## [ CP ] lastDayOfMonth: Int?
+
+v1.0.1
+
+date의 월의 마지막 날을 나타낸다.
+     
+마지막 날을 나타낼 수 없을 경우 nil
+
 ## [ CI ] init?(_:String?, dateFormat: WPDateFormat)
 
 v1.0.0
