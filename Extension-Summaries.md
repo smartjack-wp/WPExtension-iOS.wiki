@@ -273,3 +273,38 @@ Date 를 원하는 형식의 스트링으로 표현하기 위한 메서드
 
 - Parameter dateFormat: dateFormat 에 맞는 패턴
 - Returns: Date가 포맷화된 스트링
+
+# UIColor + Extension
+
+## [ CI ] init?(hexString: String)
+
+v1.0.1
+
+hexValue 로 표현된 string 값을 UIColor 로 변환한다.
+     
+- Parameter hexString: #rrggbb 혹은 #rrggbbaa로 표현되는 hexValue String
+- Returns: hex값을 변환한 UIColor
+
+## [ CI ] init?(red: UInt, green: UInt, blue: UInt, alphaPercent: UInt = 100)
+
+red green blue 값을 255 이내의 자연수로 표현하며, alpha는 100 이내의 자연수로 percent를 표현한 이니셜라이저
+     
+- Parameter red: 빨간색 값
+- Parameter green: 초록색 값
+- Parameter blue: 파란색 값
+- Parameter alphaPercent: 알파 퍼센트 값
+- Returns: 값이 변환된 UIColor
+     
+red green blue 값은 255 이내이며 256 이상이 되는 경우 nil이 리턴된다.
+alphaPercent의 경우 100이내이며 101 이상이 되는 경우 nil이 리턴된다.
+alphaPercent 는 defaultValue를 100을 가지고 있으며 생성시 생략이 가능하다.
+
+## [ IM ] hexString(withAlpha: Bool = false, uppercase: Bool = false) -> String
+
+v1.0.1
+
+UIColor의 hexValue가 표현된 String을 얻기 위한 함수
+     
+- Parameter withAlpha: 알파값을 포함한 8자리 값으로 표현할 것인지 판단하는 값
+- Parameter uppercase: 대/소문자를 표현하는 값
+- Returns: #과 hexValue 가 표현된 값
